@@ -1,31 +1,60 @@
-Cafeteria loja  Proyecto integrador de Programación Aplicada a la Inteligencia de Mercados (UIDE Loja).
+# **Observatorio de Cafeterías de Loja**
 
-## Pregunta de negocio
-¿Debemos subir los precios para aumentar los ingresos sin perder clientes?
+Proyecto integrador de Programación Aplicada a la Inteligencia de Mercados (UIDE Loja).
 
-## Quién decide y qué decisión apoya
-- **Quién decide:** Gerente de la cafeteria
-- **Decisión:** Definir los precios de y las promociones según la competencia y la demanda
+## **Cafetería elegida**
 
-## Indicadores
-- Precio de las me# Observatorio de OMA
-nsualidades de los gimnasios cafeteria competidores
-- Número de promociones y descuentos ofrecidos por la competencia
+Gatella – Loja, Ecuador.
 
-## Fuentes previstas
-- Redes sociales y páginas web oficiales de las cafeterias 
-- Google Maps y publicaciones publicitarias de los competidores
+## **Pregunta de negocio**
 
-## Estructura del proyecto
-- `data/raw/`: datos originales (no se modifican)
-- `data/processed/`: datos limpios
-- `notebooks/`: cuadernos de análisis
-- `src/`: funciones reutilizables
-- `reports/`: resultados para quien decide
-- `pyproject.toml`: dependencias del proyecto
+¿Debemos subir los precios de los productos de Gatella para aumentar los ingresos sin perder clientes?
 
-## Cómo ejecutar
-Abrir el cuaderno en Google Colab y usar *Entorno de ejecución > Reiniciar sesión y ejecutar todo*.
+## **Quién decide y qué decisión apoya**
 
-## Declaración de uso de IA
-Usé ChatGPT para organizar y redactar la propuesta.
+- **Quién decide:** Gerente de Gatella.
+- **Decisión:** Definir los precios y las promociones de los productos según la competencia y la demanda de los consumidores.
+
+## **Competidores seleccionados**
+
+- Café Indera.
+- Montse Coffee & Bake Shop.
+- Soul Coffee House.
+
+## **Alcance**
+
+Se analizarán cuatro cafeterías de la ciudad de Loja, incluyendo Gatella, durante un periodo de cuatro semanas. Se compararán los precios de bebidas, postres y promociones de productos similares.
+
+## **Indicadores**
+
+- Precio promedio por categoría de producto.
+- Diferencia porcentual de precios frente a la competencia.
+- Número de promociones y descuentos.
+- Cantidad de clientes.
+- Ingresos por ventas.
+
+## **¿Cómo se va a probar?**
+
+Se recopilarán y analizarán los datos mediante Python. Se propone probar un incremento del 5 % en productos seleccionados de Gatella y comparar los ingresos y la cantidad de clientes antes y después del cambio, con autorización de la gerencia.
+
+## **Fuentes previstas**
+
+- Redes sociales oficiales de las cafeterías.
+- Menús y cartas de precios.
+- Google Maps.
+- Publicaciones publicitarias.
+- Registros internos de ventas de Gatella.
+
+## **Estructura del proyecto**
+
+- `data/raw/`: datos originales sin modificar.
+- `data/processed/`: datos limpios y organizados.
+- `notebooks/`: cuadernos de análisis y visualización.
+- `src/`: funciones reutilizables.
+- `reports/`: resultados y recomendaciones para el gerente.
+- `pyproject.toml`: dependencias del proyecto.
+- `README.md`: descripción general del proyecto.
+
+## **Resultado esperado**
+
+Determinar si Gatella puede incrementar sus precios sin reducir la cantidad de clientes y establecer una estrategia de precios competitiva que permita aumentar sus ingresos.
